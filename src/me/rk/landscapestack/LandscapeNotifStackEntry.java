@@ -10,7 +10,7 @@ import java.lang.reflect.Method;
 import java.lang.reflect.Modifier;
 
 /**
- * Headless LSPosed module: enables ColorOS stacked notifications in Landscape mode.
+ * LSPosed module: enables ColorOS stacked notifications in Landscape mode.
  * Scope: com.android.systemui. Active immediately when enabled in LSPosed.
  */
 public class LandscapeNotifStackEntry implements IXposedHookLoadPackage {

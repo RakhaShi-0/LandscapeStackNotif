@@ -1,12 +1,12 @@
 # ColorOS Landscape Notif Stack
 
-A lightweight, headless LSPosed module that enables ColorOS's native **stacked notifications** in **Landscape** mode.
+A lightweight LSPosed module that enables ColorOS's native **stacked notifications** in **Landscape** mode.
 
 ## What it does
 
 Starting with **ColorOS 16.1** (including **ColorOS 16.0.7** builds that include ColorOS 16.1 features), SystemUI introduces native stacked notifications in the notification shade—but restricts them to Portrait orientation by default.
 
-**Landscape Notif Stack** lifts that restriction so stacked notifications work in Landscape mode as well. It is a **headless module** (no launcher icon or settings UI): once enabled in LSPosed, it works automatically.
+**Landscape Notif Stack** lifts that restriction so stacked notifications work in Landscape mode as well. There is no launcher icon or settings UI: once enabled in LSPosed, it works automatically.
 
 ## Screenshot
 
