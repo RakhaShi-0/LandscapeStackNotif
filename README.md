@@ -26,7 +26,7 @@ Starting with **ColorOS 16.1** (including **ColorOS 16.0.7** builds that include
 
 ## Tested on
 
-- ColorOS 16.0.7 (with ColorOS 16.1 notification stack)
+- ColorOS 16.0.7
 - KernelSU-Next
 - LSPosed
 
