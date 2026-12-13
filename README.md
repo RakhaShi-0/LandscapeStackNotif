@@ -33,18 +33,7 @@ Specifically:
 - Methods containing `StackedNotification`, `Enable`, `Support`, or `Portrait` are hooked to return `true`.
 - Methods containing `Landscape` are hooked to return `false` (bypassing landscape-disable checks).
 
-## Building from source
-
-Requires Java 11+, Android `d8`, `aapt2`, `apksigner`, and Xposed API stubs:
-
-```bash
-rm -rf build && mkdir -p build/classes build/dex build/out
-javac --release 11 -cp "<path-to-xposed-stubs>" -d build/classes src/me/rk/landscapestack/LandscapeNotifStackEntry.java
-d8 --min-api 30 --output build/dex $(find build/classes -name "*.class")
-aapt2 compile --dir res -o build/res_flat.zip
-aapt2 link --auto-add-overlay -o build/out/unsigned.apk -I /system/framework/framework-res.apk --manifest AndroidManifest.xml -A assets -R build/res_flat.zip
-# Add build/dex/classes.dex into build/out/unsigned.apk and sign with apksigner
-```
+If the target classes or methods are not present on your ROM (e.g. older ColorOS versions without native notification stack), the module logs an error in LSPosed and does **not** modify SystemUI or cause crashes.
 
 ## License
 
